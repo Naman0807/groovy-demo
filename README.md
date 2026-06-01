@@ -132,6 +132,25 @@ python data/generate_data.py && python train.py && python active_learning.py && 
 └── README.md                      # This file
 ```
 
+## What I Would Do With More Time
+
+This project hits the acceptance criteria, but it has real limitations. Here's what I'd fix or add if I had another week:
+
+### 1. Replace the synthetic data with real bank data
+The 500 transactions are clean, balanced, and perfectly labeled. Real bank feeds are messy — duplicates, misspellings ("Starbuks", "Starbcks"), international merchant names, refunds, partial matches. I'd source real transaction data (public datasets or anonymized samples) and add a data cleaning pipeline that handles fuzzy matching, normalization, and outlier detection before classification even starts.
+
+### 2. Build an actual human-in-the-loop UI
+Right now "human corrections" are simulated by feeding ground-truth labels back into the model. In reality, you'd need a dedicated review queue — a split-screen interface where a human reviewer sees low-confidence predictions, corrects them with one click, and the model retrains in the background. I'd build that as a separate "Review" tab in the dashboard with keyboard shortcuts for fast labeling.
+
+### 3. Swap TF-IDF + LogReg for a small transformer
+Logistic regression on bag-of-ngrams is a decent baseline, but it misses semantic similarity. "Shell Gas Station" and "ExxonMobil" share zero ngram overlap despite being the same category. A small DistilBERT (or even a 2-layer CNN on char-level embeddings) would capture these patterns. I'd fine-tune on free Colab T4 and export the ONNX artifact for local inference.
+
+### 4. Use the LLM fallback properly (not a simulation)
+The Gemini integration works, but the dashboard currently simulates the LLM lift with a fixed +6% bump. With a real API key, I'd route actual low-confidence rows to the LLM, measure real latency/cost, and build a cost-accuracy Pareto curve to decide the optimal confidence threshold.
+
+
+This would make the project genuinely production-ready.
+
 ## Tech Stack
 
 - **ML**: scikit-learn (TF-IDF, LogisticRegression)

@@ -1,0 +1,93 @@
+{
+  "project": "Bank Transaction Categoriser with Active-Learning Loop",
+  "author": "Naman Parmar",
+  "timestamp": "2026-06-01T12:47:55.634578",
+  "dataset": {
+    "total_transactions": 500,
+    "train_size": 400,
+    "test_size": 100,
+    "categories": [
+      "Education",
+      "Entertainment",
+      "Food & Dining",
+      "Healthcare",
+      "Other",
+      "Personal Care",
+      "Shopping",
+      "Transportation",
+      "Travel",
+      "Utilities"
+    ],
+    "num_categories": 10
+  },
+  "model": {
+    "type": "LogisticRegression",
+    "vectorizer": "TF-IDF (max_features=1000, ngram_range=(1,2))",
+    "hyperparams": {
+      "C": 100,
+      "max_iter": 1000,
+      "random_state": 42
+    }
+  },
+  "active_learning": {
+    "initial_train": 300,
+    "pool_size": 100,
+    "corrections_per_round": 10,
+    "num_rounds": 3,
+    "total_corrections": 30,
+    "accuracy_curve": [
+      0.79,
+      0.83,
+      0.86,
+      0.86
+    ],
+    "curve_labels": [
+      "Baseline",
+      "Round 1",
+      "Round 2",
+      "Round 3"
+    ]
+  },
+  "results": {
+    "baseline_accuracy": 0.86,
+    "llm_fallback_accuracy": 0.98,
+    "active_learning_accuracy": 0.86,
+    "llm_accuracy_lift": 0.12,
+    "al_accuracy_lift": 0.07,
+    "avg_confidence": 0.8326,
+    "low_confidence_pct": 0.17
+  },
+  "quality_gates": {
+    "baseline_accuracy": {
+      "value": 0.86,
+      "threshold": 0.75,
+      "passed": true
+    },
+    "llm_lift": {
+      "value": 0.12,
+      "threshold": 0.05,
+      "passed": true
+    },
+    "learning_curve_monotonic": {
+      "value": [
+        0.79,
+        0.83,
+        0.86,
+        0.86
+      ],
+      "threshold": "non-decreasing",
+      "passed": true
+    },
+    "total_corrections": {
+      "value": 30,
+      "threshold": 30,
+      "passed": true
+    }
+  },
+  "all_gates_passed": true,
+  "files": {
+    "learning_curve": "models/learning_curve.png",
+    "predictions_csv": "evaluation/predictions.csv",
+    "artifact_json": "evaluation/evaluation_artifact.json"
+  }
+}

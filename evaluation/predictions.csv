@@ -1,0 +1,101 @@
+transaction_id,merchant,true_category,predicted_category,confidence,correct,llm_corrected
+TX0104,Ritz Carlton,Travel,Travel,0.9506,True,False
+TX0432,Humana,Healthcare,Healthcare,0.9546,True,False
+TX0493,LegalZoom,Other,Other,0.9743,True,False
+TX0131,Kohl's,Shopping,Shopping,0.9515,True,False
+TX0439,BP Gas Station,Transportation,Transportation,0.9677,True,False
+TX0418,Hotels.com,Travel,Travel,0.9957,True,False
+TX0204,ParkWhiz,Transportation,Transportation,0.9548,True,False
+TX0145,Aetna,Healthcare,Healthcare,0.9823,True,False
+TX0269,Dunkin Donuts,Food & Dining,Entertainment,0.1191,False,True
+TX0380,Epic Games,Entertainment,Entertainment,0.1191,True,False
+TX0010,Sonic Drive-In,Food & Dining,Food & Dining,0.9634,True,False
+TX0236,Babbel,Education,Education,0.9546,True,False
+TX0113,Valero,Transportation,Transportation,0.9548,True,False
+TX0044,Casella Waste,Utilities,Utilities,0.9415,True,False
+TX0047,Aqua America,Utilities,Utilities,0.9532,True,False
+TX0033,Southern Company,Utilities,Utilities,0.9532,True,False
+TX0325,Aqua America,Utilities,Utilities,0.9532,True,False
+TX0157,Foot Locker,Shopping,Entertainment,0.1191,False,False
+TX0220,Duke Energy,Utilities,Entertainment,0.1191,False,True
+TX0384,Wendy's,Food & Dining,Food & Dining,0.954,True,False
+TX0243,AT&T Mobile,Utilities,Utilities,0.981,True,False
+TX0283,Bath & Body Works,Personal Care,Personal Care,0.9767,True,False
+TX0285,Best Western,Travel,Travel,0.9826,True,False
+TX0497,Rite Aid,Healthcare,Healthcare,0.9693,True,False
+TX0496,Avvo,Other,Other,0.9541,True,False
+TX0274,HBO Max,Entertainment,Entertainment,0.9748,True,False
+TX0422,Walgreens Boots,Personal Care,Personal Care,0.938,True,False
+TX0437,LSAC,Education,Education,0.9745,True,False
+TX0463,Zelle,Other,Other,0.9821,True,False
+TX0365,Steam,Entertainment,Entertainment,0.955,True,False
+TX0485,AT&T Internet,Utilities,Utilities,0.9765,True,False
+TX0053,Booking.com,Travel,Travel,0.9859,True,False
+TX0045,Greyhound,Transportation,Transportation,0.9548,True,False
+TX0354,Skyscanner,Travel,Entertainment,0.1191,False,True
+TX0246,Disney+,Entertainment,Entertainment,0.955,True,False
+TX0060,Rocket Lawyer,Other,Other,0.9743,True,False
+TX0043,SpotHero,Transportation,Transportation,0.9548,True,False
+TX0293,Western Union,Other,Other,0.981,True,False
+TX0080,Khan Academy,Education,Entertainment,0.1191,False,True
+TX0266,Airbnb,Travel,Travel,0.9855,True,False
+TX0249,Holiday Inn,Travel,Travel,0.9725,True,False
+TX0254,Great Clips,Personal Care,Personal Care,0.9618,True,False
+TX0072,Progressive,Other,Other,0.9868,True,False
+TX0077,Chevron,Transportation,Transportation,0.9548,True,False
+TX0473,Quest Diagnostics,Healthcare,Healthcare,0.9823,True,False
+TX0481,Aetna,Healthcare,Healthcare,0.9823,True,False
+TX0146,The Body Shop,Personal Care,Personal Care,0.958,True,False
+TX0012,Vivid Seats,Entertainment,Entertainment,0.955,True,False
+TX0003,SpotHero,Transportation,Transportation,0.9548,True,False
+TX0309,Pimsleur,Education,Entertainment,0.1191,False,True
+TX0466,Arby's,Food & Dining,Food & Dining,0.954,True,False
+TX0480,Vivid Seats,Entertainment,Entertainment,0.955,True,False
+TX0457,Babbel,Education,Education,0.9546,True,False
+TX0216,Royal Caribbean,Travel,Travel,0.9725,True,False
+TX0184,Nail Salon,Personal Care,Entertainment,0.1191,False,True
+TX0343,Barnes & Noble,Shopping,Shopping,0.9518,True,False
+TX0227,Molina Healthcare,Healthcare,Healthcare,0.9546,True,False
+TX0415,Molina Healthcare,Healthcare,Healthcare,0.9546,True,False
+TX0199,Booking.com,Travel,Travel,0.9859,True,False
+TX0151,WellCare,Healthcare,Healthcare,0.9546,True,False
+TX0181,Cost Cutters,Personal Care,Entertainment,0.1191,False,True
+TX0470,LinkedIn Learning,Education,Education,0.9546,True,False
+TX0426,Costco,Shopping,Entertainment,0.1191,False,True
+TX0328,edX,Education,Entertainment,0.1191,False,True
+TX0052,Sephora,Personal Care,Personal Care,0.989,True,False
+TX0092,Jack in the Box,Food & Dining,Food & Dining,0.9615,True,False
+TX0301,Veolia Water,Utilities,Utilities,0.9865,True,False
+TX0189,Samsung Store,Shopping,Shopping,0.9684,True,False
+TX0190,LSAC,Education,Education,0.9745,True,False
+TX0013,American Airlines,Transportation,Transportation,0.9891,True,False
+TX0176,JetBlue,Transportation,Transportation,0.9748,True,False
+TX0223,Disney+,Entertainment,Entertainment,0.955,True,False
+TX0272,Domino's Pizza,Food & Dining,Food & Dining,0.963,True,False
+TX0337,Sport Clips,Personal Care,Personal Care,0.9618,True,False
+TX0454,GoodRx,Healthcare,Entertainment,0.1191,False,True
+TX0307,Uber,Transportation,Transportation,0.9548,True,False
+TX0461,United Airlines,Transportation,Transportation,0.7708,True,False
+TX0034,Massage Envy,Personal Care,Entertainment,0.1191,False,False
+TX0153,Walmart Beauty,Personal Care,Personal Care,0.9823,True,False
+TX0476,Home Depot,Shopping,Shopping,0.9515,True,False
+TX0495,Burger King,Food & Dining,Food & Dining,0.4958,True,False
+TX0149,Blow Bar,Personal Care,Personal Care,0.9735,True,False
+TX0275,Amazon Textbooks,Education,Shopping,0.5449,False,True
+TX0193,Habitat for Humanity,Other,Other,0.9541,True,False
+TX0441,Goodwill,Other,Entertainment,0.1191,False,True
+TX0191,Sheraton Hotels,Travel,Travel,0.9772,True,False
+TX0014,WellCare,Healthcare,Healthcare,0.9546,True,False
+TX0348,Grammarly,Education,Education,0.9745,True,False
+TX0231,Planet Fitness,Healthcare,Healthcare,0.5886,True,False
+TX0161,Holiday Inn,Travel,Travel,0.9725,True,False
+TX0030,Nintendo eShop,Entertainment,Entertainment,0.9823,True,False
+TX0366,IKEA,Shopping,Shopping,0.9732,True,False
+TX0353,College Board,Education,Education,0.99,True,False
+TX0242,Barnes & Noble,Shopping,Shopping,0.9518,True,False
+TX0186,Verizon Fios,Utilities,Utilities,0.9532,True,False
+TX0319,Airbnb,Travel,Travel,0.9855,True,False
+TX0217,Alamo Drafthouse,Entertainment,Entertainment,0.955,True,False
+TX0413,Alamo Drafthouse,Entertainment,Entertainment,0.955,True,False
+TX0368,Kroger,Food & Dining,Food & Dining,0.954,True,False
+TX0147,Venmo,Other,Other,0.9541,True,False

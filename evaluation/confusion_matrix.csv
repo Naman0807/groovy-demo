@@ -1,0 +1,11 @@
+,Education,Entertainment,Food & Dining,Healthcare,Other,Personal Care,Shopping,Transportation,Travel,Utilities
+Education,7,3,0,0,0,0,1,0,0,0
+Entertainment,0,10,0,0,0,0,0,0,0,0
+Food & Dining,0,1,7,0,0,0,0,0,0,0
+Healthcare,0,1,0,10,0,0,0,0,0,0
+Other,0,1,0,0,8,0,0,0,0,0
+Personal Care,0,3,0,0,0,8,0,0,0,0
+Shopping,0,2,0,0,0,0,6,0,0,0
+Transportation,0,0,0,0,0,0,0,11,0,0
+Travel,0,1,0,0,0,0,0,0,11,0
+Utilities,0,1,0,0,0,0,0,0,0,8
