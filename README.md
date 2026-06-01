@@ -145,9 +145,6 @@ Right now "human corrections" are simulated by feeding ground-truth labels back 
 ### 3. Swap TF-IDF + LogReg for a small transformer
 Logistic regression on bag-of-ngrams is a decent baseline, but it misses semantic similarity. "Shell Gas Station" and "ExxonMobil" share zero ngram overlap despite being the same category. A small DistilBERT (or even a 2-layer CNN on char-level embeddings) would capture these patterns. I'd fine-tune on free Colab T4 and export the ONNX artifact for local inference.
 
-### 4. Use the LLM fallback properly (not a simulation)
-The Gemini integration works, but the dashboard currently simulates the LLM lift with a fixed +6% bump. With a real API key, I'd route actual low-confidence rows to the LLM, measure real latency/cost, and build a cost-accuracy Pareto curve to decide the optimal confidence threshold.
-
 
 This would make the project genuinely production-ready.
 
