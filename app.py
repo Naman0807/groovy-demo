@@ -72,11 +72,16 @@ def render_confusion_matrix(metrics: dict):
 
 def render_per_category_accuracy(metrics: dict):
     st.markdown("### 📊 Per-Category Accuracy")
-    st.caption("Accuracy breakdown across all identified merchant categories.")
+    st.caption("Accuracy breakdown across all identified merchant categories. *(n = sample count)*")
     per_cat = metrics.get("per_category_accuracy", {})
     
+    # Count samples per category from the dataset for (n=count) badges
+    df = load_data()
+    counts = df["category"].value_counts()
+    x_labels = [f"{cat} (n={counts.get(cat, 0)})" for cat in per_cat.keys()]
+    
     fig = px.bar(
-        x=list(per_cat.keys()), 
+        x=x_labels, 
         y=list(per_cat.values()),
         labels={"x": "Category", "y": "Accuracy"},
         color=list(per_cat.values()),
@@ -84,7 +89,7 @@ def render_per_category_accuracy(metrics: dict):
         text=[f"{a:.0%}" for a in per_cat.values()],
         template="plotly_white"
     )
-    fig.update_layout(height=400, margin=dict(l=0, r=0, t=30, b=0), showlegend=False)
+    fig.update_layout(height=400, margin=dict(l=0, r=0, t=30, b=80), showlegend=False)
     fig.update_traces(textposition="outside")
     st.plotly_chart(fig, width='stretch')
 
@@ -162,9 +167,24 @@ def render_predict_section(clf, vectorizer):
         st.markdown("### 🔮 Predict Transaction Category")
         st.caption("Test the model interactively. Low confidence predictions will trigger the LLM fallback.")
         
+        # Load unique merchant names from the dataset for the dropdown
+        df = load_data()
+        merchants = sorted(df["merchant"].unique().tolist())
+        
+        # Prepend custom entry option
+        options = ["✏️ Custom (type below)"] + merchants
+        
         col1, col2 = st.columns(2)
         with col1:
-            merchant = st.text_input("Merchant Name", value="Starbucks", placeholder="e.g., Uber, Amazon, Shell")
+            # Default to Starbucks if it exists, otherwise the first option
+            default_idx = options.index("Starbucks") if "Starbucks" in options else 0
+            selected = st.selectbox("Merchant Name", options=options, index=default_idx)
+            
+            # Show text input when "Custom" is selected
+            if selected == "✏️ Custom (type below)":
+                merchant = st.text_input("Type merchant name", placeholder="e.g., New Local Store")
+            else:
+                merchant = selected
         with col2:
             amount = st.number_input("Amount ($)", value=12.50, min_value=0.0, step=0.01)
 
@@ -205,6 +225,134 @@ def render_model_operations():
                 st.success("Model retrained successfully!")
                 st.cache_resource.clear()
                 st.rerun()
+
+
+def render_upload_retrain_section():
+    """File uploader to retrain the model on a new dataset from scratch."""
+    with st.container(border=True):
+        st.markdown("### 📤 Upload Dataset & Retrain")
+        st.caption("Upload a new CSV to retrain the model from scratch. Must include 'merchant' and 'category' columns.")
+        
+        uploaded_file = st.file_uploader(
+            "Choose a CSV file",
+            type="csv",
+            key="dataset_upload",
+            help="Required columns: merchant, category (amount is optional)"
+        )
+        
+        if uploaded_file is not None:
+            try:
+                uploaded_df = pd.read_csv(uploaded_file)
+                
+                # Normalize column names to lowercase
+                raw_cols = uploaded_df.columns.tolist()
+                uploaded_df.columns = [c.lower() for c in raw_cols]
+                
+                # Validate required columns
+                if "merchant" not in uploaded_df.columns or "category" not in uploaded_df.columns:
+                    st.error(f"CSV must contain 'merchant' and 'category' columns. Found: {raw_cols}")
+                    return
+                
+                # Show preview
+                st.markdown(f"**📋 Dataset Preview** — {len(uploaded_df)} rows, {uploaded_df['category'].nunique()} categories")
+                st.dataframe(uploaded_df.head(5), width='stretch', hide_index=True)
+                
+                # Show category distribution
+                with st.expander("📊 Category Distribution"):
+                    dist = uploaded_df["category"].value_counts().reset_index()
+                    dist.columns = ["Category", "Count"]
+                    st.dataframe(dist, width='stretch', hide_index=True)
+                
+                # Retrain button
+                if st.button("🚀 Train Model on Uploaded Data", type="primary", use_container_width=True):
+                    with st.spinner("Retraining model on uploaded dataset..."):
+                        from train import train_baseline
+                        train_baseline(uploaded_df)
+                        # Reset active learning log since data changed
+                        al_path = os.path.join(os.path.dirname(__file__), "models", "active_learning_log.json")
+                        if os.path.exists(al_path):
+                            os.remove(al_path)
+                    st.success(f"✅ Model retrained on {len(uploaded_df)} rows with {uploaded_df['category'].nunique()} categories!")
+                    st.cache_resource.clear()
+                    st.rerun()
+                    
+            except Exception as e:
+                st.error(f"Error reading file: {e}")
+
+
+def render_batch_section(clf, vectorizer):
+    """Template download + batch CSV upload and classification."""
+    with st.container(border=True):
+        st.markdown("### 📦 Batch Classification")
+        st.caption("Download a template CSV, fill in merchants, upload, and get categorized results.")
+        
+        col1, col2 = st.columns(2)
+        
+        with col1:
+            st.markdown("**📄 Download Template**")
+            template_df = pd.DataFrame({
+                "merchant": ["Starbucks", "Uber", "Amazon"],
+                "amount": [5.50, 25.00, 99.99]
+            })
+            csv_template = template_df.to_csv(index=False).encode("utf-8")
+            st.download_button(
+                label="📥 Download Sample CSV Template",
+                data=csv_template,
+                file_name="transactions_template.csv",
+                mime="text/csv",
+                use_container_width=True
+            )
+            st.caption("Contains example rows. Replace them with your own merchants.")
+        
+        with col2:
+            st.markdown("**📤 Upload & Classify**")
+            batch_file = st.file_uploader(
+                "Upload CSV with merchants",
+                type="csv",
+                key="batch_upload",
+                help="CSV must have a 'merchant' column. 'amount' is optional."
+            )
+        
+        if batch_file is not None:
+            try:
+                batch_df = pd.read_csv(batch_file)
+                batch_df.columns = [c.lower() for c in batch_df.columns]
+                
+                if "merchant" not in batch_df.columns:
+                    st.error(f"CSV must contain a 'merchant' column. Found: {list(batch_df.columns)}")
+                    return
+                
+                # Run predictions
+                results = []
+                progress_bar = st.progress(0)
+                for i, row in batch_df.iterrows():
+                    merchant_name = row["merchant"]
+                    amt = row.get("amount", None)
+                    pred, conf = predict_single(clf, vectorizer, merchant_name, amt)
+                    results.append({
+                        "merchant": merchant_name,
+                        "amount": amt if pd.notna(amt) else "",
+                        "predicted_category": pred,
+                        "confidence": f"{conf:.2%}"
+                    })
+                    progress_bar.progress((i + 1) / len(batch_df))
+                
+                results_df = pd.DataFrame(results)
+                
+                st.markdown(f"**✅ Results** — {len(results_df)} transactions classified")
+                st.dataframe(results_df, width='stretch', hide_index=True)
+                
+                # Download results
+                csv_results = results_df.to_csv(index=False).encode("utf-8")
+                st.download_button(
+                    label="📥 Download Categorized CSV",
+                    data=csv_results,
+                    file_name="categorized_transactions.csv",
+                    mime="text/csv",
+                    use_container_width=True
+                )
+            except Exception as e:
+                st.error(f"Error processing file: {e}")
 
 
 # --- Main Application Loop ---
@@ -250,6 +398,12 @@ def main():
 
     st.write("")
     render_model_operations()
+    
+    st.write("")
+    render_upload_retrain_section()
+    
+    st.write("")
+    render_batch_section(clf, vectorizer)
 
 
 if __name__ == "__main__":

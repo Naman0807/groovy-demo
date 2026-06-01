@@ -1,0 +1,301 @@
+transaction_id,merchant,amount,category
+TX0501,Spotify,11.99,Entertainment
+TX0502,Sephora,45.20,Personal Care
+TX0503,PG&E,105.40,Utilities
+TX0504,Target,87.15,Shopping
+TX0505,Uber,22.30,Transportation
+TX0506,Coursera,49.00,Education
+TX0507,Marriott,210.50,Travel
+TX0508,AMC Theatres,34.00,Entertainment
+TX0509,CVS Pharmacy,18.75,Personal Care
+TX0510,Verizon,85.00,Utilities
+TX0511,Best Buy,145.99,Shopping
+TX0512,Lyft,15.40,Transportation
+TX0513,Udemy,19.99,Education
+TX0514,Hilton,189.00,Travel
+TX0515,Netflix,15.49,Entertainment
+TX0516,Ulta Beauty,62.10,Personal Care
+TX0517,AT&T,75.20,Utilities
+TX0518,Apple Store,299.00,Shopping
+TX0519,Shell,42.50,Transportation
+TX0520,Chegg,14.95,Education
+TX0521,Airbnb,345.60,Travel
+TX0522,Hulu,12.99,Entertainment
+TX0523,Supercuts,25.00,Personal Care
+TX0524,Con Edison,112.30,Utilities
+TX0525,Walmart,120.45,Shopping
+TX0526,Amtrak,85.00,Transportation
+TX0527,Duolingo,83.88,Education
+TX0528,Expedia,412.00,Travel
+TX0529,Steam,59.99,Entertainment
+TX0530,Bath & Body Works,38.50,Personal Care
+TX0531,Comcast,95.00,Utilities
+TX0532,IKEA,215.75,Shopping
+TX0533,Chevron,38.90,Transportation
+TX0534,Codecademy,152.88,Education
+TX0535,Southwest Airlines,189.40,Travel
+TX0536,Ticketmaster,115.00,Entertainment
+TX0537,Great Clips,22.50,Personal Care
+TX0538,Southern Company,78.20,Utilities
+TX0539,Amazon,54.12,Shopping
+TX0540,EZ Pass,35.00,Transportation
+TX0541,ETS GRE,225.00,Education
+TX0542,Best Western,115.80,Travel
+TX0543,Nintendo,49.99,Entertainment
+TX0544,Lush,48.20,Personal Care
+TX0545,Water Bill,45.60,Utilities
+TX0546,Barnes & Noble,32.10,Shopping
+TX0547,JetBlue,245.00,Transportation
+TX0548,Rosetta Stone,110.00,Education
+TX0549,Delta Airlines,310.20,Travel
+TX0550,Spotify,11.99,Entertainment
+TX0551,Walmart Beauty,28.40,Personal Care
+TX0552,PG&E,98.15,Utilities
+TX0553,Target,64.20,Shopping
+TX0554,Uber,18.50,Transportation
+TX0555,Treehouse,29.99,Education
+TX0556,Marriott,280.00,Travel
+TX0557,AMC Theatres,42.50,Entertainment
+TX0558,Sephora,75.30,Personal Care
+TX0559,Verizon,105.00,Utilities
+TX0560,Best Buy,22.99,Shopping
+TX0561,Lyft,28.40,Transportation
+TX0562,Coursera,49.00,Education
+TX0563,Hilton,195.40,Travel
+TX0564,Netflix,15.49,Entertainment
+TX0565,CVS Pharmacy,14.20,Personal Care
+TX0566,AT&T,65.00,Utilities
+TX0567,Apple Store,89.00,Shopping
+TX0568,Shell,51.20,Transportation
+TX0569,Udemy,12.99,Education
+TX0570,Airbnb,210.00,Travel
+TX0571,Hulu,12.99,Entertainment
+TX0572,Ulta Beauty,44.50,Personal Care
+TX0573,Con Edison,130.40,Utilities
+TX0574,Walmart,88.90,Shopping
+TX0575,Amtrak,65.00,Transportation
+TX0576,Chegg,14.95,Education
+TX0577,Expedia,340.50,Travel
+TX0578,Steam,19.99,Entertainment
+TX0579,Supercuts,30.00,Personal Care
+TX0580,Comcast,115.20,Utilities
+TX0581,IKEA,145.00,Shopping
+TX0582,Chevron,44.10,Transportation
+TX0583,Duolingo,83.88,Education
+TX0584,Southwest Airlines,215.00,Travel
+TX0585,Ticketmaster,85.50,Entertainment
+TX0586,Bath & Body Works,25.60,Personal Care
+TX0587,Southern Company,92.10,Utilities
+TX0588,Amazon,112.40,Shopping
+TX0589,EZ Pass,50.00,Transportation
+TX0590,Codecademy,152.88,Education
+TX0591,Best Western,98.50,Travel
+TX0592,Nintendo,59.99,Entertainment
+TX0593,Great Clips,24.00,Personal Care
+TX0594,Water Bill,55.40,Utilities
+TX0595,Barnes & Noble,45.00,Shopping
+TX0596,JetBlue,178.90,Transportation
+TX0597,ETS GRE,225.00,Education
+TX0598,Delta Airlines,285.00,Travel
+TX0599,Spotify,11.99,Entertainment
+TX0600,Lush,35.80,Personal Care
+TX0601,PG&E,110.20,Utilities
+TX0602,Target,92.40,Shopping
+TX0603,Uber,32.10,Transportation
+TX0604,Rosetta Stone,85.00,Education
+TX0605,Marriott,240.00,Travel
+TX0606,AMC Theatres,28.50,Entertainment
+TX0607,Walmart Beauty,41.20,Personal Care
+TX0608,Verizon,95.50,Utilities
+TX0609,Best Buy,55.00,Shopping
+TX0610,Lyft,21.30,Transportation
+TX0611,Treehouse,29.99,Education
+TX0612,Hilton,210.50,Travel
+TX0613,Netflix,15.49,Entertainment
+TX0614,Sephora,88.90,Personal Care
+TX0615,AT&T,85.20,Utilities
+TX0616,Apple Store,129.00,Shopping
+TX0617,Shell,48.50,Transportation
+TX0618,Coursera,49.00,Education
+TX0619,Airbnb,415.00,Travel
+TX0620,Hulu,12.99,Entertainment
+TX0621,CVS Pharmacy,22.10,Personal Care
+TX0622,Con Edison,105.80,Utilities
+TX0623,Walmart,67.40,Shopping
+TX0624,Amtrak,95.00,Transportation
+TX0625,Udemy,15.99,Education
+TX0626,Expedia,280.40,Travel
+TX0627,Steam,29.99,Entertainment
+TX0628,Ulta Beauty,54.20,Personal Care
+TX0629,Comcast,105.00,Utilities
+TX0630,IKEA,310.20,Shopping
+TX0631,Chevron,39.50,Transportation
+TX0632,Chegg,14.95,Education
+TX0633,Southwest Airlines,155.00,Travel
+TX0634,Ticketmaster,95.20,Entertainment
+TX0635,Supercuts,28.00,Personal Care
+TX0636,Southern Company,84.50,Utilities
+TX0637,Amazon,78.90,Shopping
+TX0638,EZ Pass,25.00,Transportation
+TX0639,Duolingo,83.88,Education
+TX0640,Best Western,135.00,Travel
+TX0641,Nintendo,19.99,Entertainment
+TX0642,Bath & Body Works,42.10,Personal Care
+TX0643,Water Bill,48.20,Utilities
+TX0644,Barnes & Noble,27.50,Shopping
+TX0645,JetBlue,198.50,Transportation
+TX0646,Codecademy,152.88,Education
+TX0647,Delta Airlines,350.00,Travel
+TX0648,Spotify,11.99,Entertainment
+TX0649,Great Clips,21.00,Personal Care
+TX0650,PG&E,102.50,Utilities
+TX0651,Target,115.60,Shopping
+TX0652,Uber,15.80,Transportation
+TX0653,ETS GRE,225.00,Education
+TX0654,Marriott,310.20,Travel
+TX0655,AMC Theatres,38.00,Entertainment
+TX0656,Lush,55.40,Personal Care
+TX0657,Verizon,115.00,Utilities
+TX0658,Best Buy,89.99,Shopping
+TX0659,Lyft,24.50,Transportation
+TX0660,Rosetta Stone,95.00,Education
+TX0661,Hilton,185.00,Travel
+TX0662,Netflix,15.49,Entertainment
+TX0663,Walmart Beauty,34.50,Personal Care
+TX0664,AT&T,95.40,Utilities
+TX0665,Apple Store,45.00,Shopping
+TX0666,Shell,55.20,Transportation
+TX0667,Treehouse,29.99,Education
+TX0668,Airbnb,290.00,Travel
+TX0669,Hulu,12.99,Entertainment
+TX0670,Sephora,65.80,Personal Care
+TX0671,Con Edison,118.50,Utilities
+TX0672,Walmart,145.20,Shopping
+TX0673,Amtrak,110.00,Transportation
+TX0674,Coursera,49.00,Education
+TX0675,Expedia,450.00,Travel
+TX0676,Steam,49.99,Entertainment
+TX0677,CVS Pharmacy,19.50,Personal Care
+TX0678,Comcast,125.00,Utilities
+TX0679,IKEA,85.40,Shopping
+TX0680,Chevron,42.80,Transportation
+TX0681,Udemy,24.99,Education
+TX0682,Southwest Airlines,195.50,Travel
+TX0683,Ticketmaster,150.00,Entertainment
+TX0684,Ulta Beauty,48.90,Personal Care
+TX0685,Southern Company,76.40,Utilities
+TX0686,Amazon,92.50,Shopping
+TX0687,EZ Pass,40.00,Transportation
+TX0688,Chegg,14.95,Education
+TX0689,Best Western,105.00,Travel
+TX0690,Nintendo,39.99,Entertainment
+TX0691,Supercuts,26.50,Personal Care
+TX0692,Water Bill,52.10,Utilities
+TX0693,Barnes & Noble,55.20,Shopping
+TX0694,JetBlue,215.00,Transportation
+TX0695,Duolingo,83.88,Education
+TX0696,Delta Airlines,295.40,Travel
+TX0697,Spotify,11.99,Entertainment
+TX0698,Bath & Body Works,32.40,Personal Care
+TX0699,PG&E,95.80,Utilities
+TX0700,Target,78.50,Shopping
+TX0701,Uber,28.40,Transportation
+TX0702,Codecademy,152.88,Education
+TX0703,Marriott,265.00,Travel
+TX0704,AMC Theatres,45.00,Entertainment
+TX0705,Great Clips,23.50,Personal Care
+TX0706,Verizon,85.50,Utilities
+TX0707,Best Buy,110.00,Shopping
+TX0708,Lyft,19.20,Transportation
+TX0709,ETS GRE,225.00,Education
+TX0710,Hilton,225.00,Travel
+TX0711,Netflix,15.49,Entertainment
+TX0712,Lush,62.10,Personal Care
+TX0713,AT&T,105.20,Utilities
+TX0714,Apple Store,199.00,Shopping
+TX0715,Shell,45.60,Transportation
+TX0716,Rosetta Stone,120.00,Education
+TX0717,Airbnb,380.00,Travel
+TX0718,Hulu,12.99,Entertainment
+TX0719,Walmart Beauty,29.80,Personal Care
+TX0720,Con Edison,124.50,Utilities
+TX0721,Walmart,95.60,Shopping
+TX0722,Amtrak,75.00,Transportation
+TX0723,Treehouse,29.99,Education
+TX0724,Expedia,320.50,Travel
+TX0725,Steam,14.99,Entertainment
+TX0726,Sephora,82.40,Personal Care
+TX0727,Comcast,110.00,Utilities
+TX0728,IKEA,175.20,Shopping
+TX0729,Chevron,48.20,Transportation
+TX0730,Coursera,49.00,Education
+TX0731,Southwest Airlines,175.00,Travel
+TX0732,Ticketmaster,125.50,Entertainment
+TX0733,CVS Pharmacy,16.80,Personal Care
+TX0734,Southern Company,88.20,Utilities
+TX0735,Amazon,64.30,Shopping
+TX0736,EZ Pass,30.00,Transportation
+TX0737,Udemy,11.99,Education
+TX0738,Best Western,125.40,Travel
+TX0739,Nintendo,29.99,Entertainment
+TX0740,Ulta Beauty,58.90,Personal Care
+TX0741,Water Bill,49.50,Utilities
+TX0742,Barnes & Noble,38.40,Shopping
+TX0743,JetBlue,265.00,Transportation
+TX0744,Chegg,14.95,Education
+TX0745,Delta Airlines,340.20,Travel
+TX0746,Spotify,11.99,Entertainment
+TX0747,Supercuts,29.00,Personal Care
+TX0748,PG&E,108.40,Utilities
+TX0749,Target,105.20,Shopping
+TX0750,Uber,21.50,Transportation
+TX0751,Duolingo,83.88,Education
+TX0752,Marriott,295.00,Travel
+TX0753,AMC Theatres,32.00,Entertainment
+TX0754,Bath & Body Works,45.60,Personal Care
+TX0755,Verizon,105.80,Utilities
+TX0756,Best Buy,75.00,Shopping
+TX0757,Lyft,26.40,Transportation
+TX0758,Codecademy,152.88,Education
+TX0759,Hilton,205.00,Travel
+TX0760,Netflix,15.49,Entertainment
+TX0761,Great Clips,20.50,Personal Care
+TX0762,AT&T,78.50,Utilities
+TX0763,Apple Store,349.00,Shopping
+TX0764,Shell,52.40,Transportation
+TX0765,ETS GRE,225.00,Education
+TX0766,Airbnb,260.00,Travel
+TX0767,Hulu,12.99,Entertainment
+TX0768,Lush,41.20,Personal Care
+TX0769,Con Edison,115.60,Utilities
+TX0770,Walmart,112.50,Shopping
+TX0771,Amtrak,85.50,Transportation
+TX0772,Rosetta Stone,105.00,Education
+TX0773,Expedia,390.00,Travel
+TX0774,Steam,39.99,Entertainment
+TX0775,Walmart Beauty,36.80,Personal Care
+TX0776,Comcast,98.50,Utilities
+TX0777,IKEA,245.00,Shopping
+TX0778,Chevron,41.50,Transportation
+TX0779,Treehouse,29.99,Education
+TX0780,Southwest Airlines,205.40,Travel
+TX0781,Ticketmaster,105.00,Entertainment
+TX0782,Sephora,55.20,Personal Care
+TX0783,Southern Company,81.40,Utilities
+TX0784,Amazon,88.90,Shopping
+TX0785,EZ Pass,60.00,Transportation
+TX0786,Coursera,49.00,Education
+TX0787,Best Western,115.00,Travel
+TX0788,Nintendo,49.99,Entertainment
+TX0789,CVS Pharmacy,24.50,Personal Care
+TX0790,Water Bill,51.80,Utilities
+TX0791,Barnes & Noble,42.10,Shopping
+TX0792,JetBlue,225.00,Transportation
+TX0793,Udemy,14.99,Education
+TX0794,Delta Airlines,315.00,Travel
+TX0795,Spotify,11.99,Entertainment
+TX0796,Ulta Beauty,68.40,Personal Care
+TX0797,PG&E,112.50,Utilities
+TX0798,Target,84.60,Shopping
+TX0799,Uber,35.20,Transportation
+TX0800,Chegg,14.95,Education
