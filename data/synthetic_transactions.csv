@@ -1,0 +1,501 @@
+transaction_id,merchant,amount,category
+TX0402,Ticketmaster,11.29,Entertainment
+TX0254,Great Clips,38.42,Personal Care
+TX0401,Great Clips,91.95,Personal Care
+TX0033,Southern Company,84.26,Utilities
+TX0440,Amazon,46.6,Shopping
+TX0155,Lush,23.22,Personal Care
+TX0407,Lush,41.92,Personal Care
+TX0139,EZ Pass,49.08,Transportation
+TX0242,Barnes & Noble,71.51,Shopping
+TX0323,JetBlue,142.59,Transportation
+TX0208,Codecademy,152.88,Education
+TX0285,Best Western,64.69,Travel
+TX0112,Walmart Beauty,93.52,Personal Care
+TX0431,Hertz Car Rental,72.76,Transportation
+TX0144,ETS GRE,148.42,Education
+TX0372,Rosetta Stone,57.52,Education
+TX0494,Treehouse,31.88,Education
+TX0095,Bath & Body Works,85.88,Personal Care
+TX0264,In-N-Out Burger,25.45,Food & Dining
+TX0283,Bath & Body Works,19.87,Personal Care
+TX0276,Zelle,156.26,Other
+TX0015,Jack in the Box,37.16,Food & Dining
+TX0060,Rocket Lawyer,193.05,Other
+TX0051,Nike Store,286.51,Shopping
+TX0072,Progressive,97.17,Other
+TX0131,Kohl's,17.19,Shopping
+TX0342,GMAC,197.8,Education
+TX0409,Hair Cuttery,60.8,Personal Care
+TX0314,Sheraton Hotels,74.39,Travel
+TX0321,United Water,33.01,Utilities
+TX0007,Walgreens Boots,73.02,Personal Care
+TX0281,Ticketmaster,18.97,Entertainment
+TX0117,Aqua America,137.48,Utilities
+TX0318,Nordstrom,137.05,Shopping
+TX0041,Kayak,163.14,Travel
+TX0063,Cigna,451.31,Healthcare
+TX0111,Sephora,68.45,Personal Care
+TX0295,Codecademy,105.09,Education
+TX0333,GFL Environmental,95.68,Utilities
+TX0462,Health Mart,384.86,Healthcare
+TX0113,Valero,47.03,Transportation
+TX0126,Target,99.39,Shopping
+TX0383,Apple Store,38.18,Shopping
+TX0105,Shell Gas Station,74.16,Transportation
+TX0360,Wendy's,30.09,Food & Dining
+TX0252,UnitedHealthcare,283.43,Healthcare
+TX0054,Mayo Clinic,131.13,Healthcare
+TX0375,TurboTax,117.09,Other
+TX0220,Duke Energy,157.31,Utilities
+TX0200,Babbel,41.36,Education
+TX0069,Safeway,28.13,Food & Dining
+TX0137,YouTube Premium,9.23,Entertainment
+TX0202,Sephora,91.16,Personal Care
+TX0088,Best Western,240.35,Travel
+TX0347,Booking.com,375.1,Travel
+TX0205,Marriott Hotels,72.63,Travel
+TX0371,Western Union,129.59,Other
+TX0365,Steam,55.47,Entertainment
+TX0311,Health Mart,485.54,Healthcare
+TX0003,SpotHero,113.69,Transportation
+TX0236,Babbel,122.57,Education
+TX0216,Royal Caribbean,101.48,Travel
+TX0025,Ritual,28.26,Personal Care
+TX0134,American Airlines,132.1,Transportation
+TX0194,LegalZoom,98.01,Other
+TX0031,LabCorp,332.89,Healthcare
+TX0009,Cash App,162.84,Other
+TX0188,IKEA,121.08,Shopping
+TX0453,BP Gas Station,70.46,Transportation
+TX0282,Uber,43.58,Transportation
+TX0019,Chevron,102.58,Transportation
+TX0004,Bath & Body Works,61.1,Personal Care
+TX0304,Rocket Lawyer,128.78,Other
+TX0319,Airbnb,62.99,Travel
+TX0300,Progressive,190.4,Other
+TX0292,Nordstrom,182.56,Shopping
+TX0133,Tidal,16.28,Entertainment
+TX0255,IHG Hotels,187.98,Travel
+TX0294,Carnival Cruise,186.84,Travel
+TX0221,Veolia Water,179.02,Utilities
+TX0424,Unknown Merchant,59.07,Other
+TX0046,Booking.com,479.22,Travel
+TX0382,Republic Services,196.23,Utilities
+TX0090,Lowe's,96.05,Shopping
+TX0455,Geico,114.53,Other
+TX0151,WellCare,167.25,Healthcare
+TX0250,Greyhound,41.02,Transportation
+TX0104,Ritz Carlton,468.06,Travel
+TX0101,AT&T Internet,177.34,Utilities
+TX0058,Best Buy,201.33,Shopping
+TX0327,Alamo Drafthouse,36.67,Entertainment
+TX0098,Zelle,117.89,Other
+TX0209,Codecademy,168.63,Education
+TX0411,Orbitz,233.65,Travel
+TX0223,Disney+,38.79,Entertainment
+TX0266,Airbnb,442.72,Travel
+TX0492,Delta Airlines,90.61,Transportation
+TX0246,Disney+,20.55,Entertainment
+TX0070,Rite Aid Pharmacy,31.46,Personal Care
+TX0278,Veolia Water,247.81,Utilities
+TX0251,Pandora,42.53,Entertainment
+TX0150,Regal Cinemas,30.43,Entertainment
+TX0106,Bank Transfer,19.29,Other
+TX0055,Nintendo eShop,57.24,Entertainment
+TX0094,CVS Health,10.4,Personal Care
+TX0154,Blue Cross Blue Shield,353.15,Healthcare
+TX0316,Cruise Critic,248.92,Travel
+TX0395,Chegg,79.5,Education
+TX0354,Skyscanner,66.15,Travel
+TX0125,Geico,33.88,Other
+TX0124,Ulta Beauty,84.29,Personal Care
+TX0466,Arby's,70.04,Food & Dining
+TX0170,Venmo,145.08,Other
+TX0279,Veolia Water,166.63,Utilities
+TX0024,Turo,98.9,Transportation
+TX0352,Gold's Gym,431.78,Healthcare
+TX0050,Amazon Prime Video,27.44,Entertainment
+TX0233,Dell Technologies,161.31,Shopping
+TX0057,EZ Pass,84.58,Transportation
+TX0168,Steam,39.79,Entertainment
+TX0457,Babbel,19.77,Education
+TX0391,Best Western,385.95,Travel
+TX0445,ParkWhiz,101.13,Transportation
+TX0367,US Cellular,86.17,Utilities
+TX0350,AT&T Mobile,167.12,Utilities
+TX0016,American Airlines,21.03,Transportation
+TX0499,Follett,24.94,Education
+TX0312,Follett,166.74,Education
+TX0465,Salvation Army,130.33,Other
+TX0410,Kohl's,199.93,Shopping
+TX0341,Carnival Cruise,461.04,Travel
+TX0486,Cox Communications,102.19,Utilities
+TX0296,Holiday Inn,86.2,Travel
+TX0377,Codecademy,11.54,Education
+TX0380,Epic Games,49.7,Entertainment
+TX0477,Jimmy John's,10.71,Food & Dining
+TX0218,Quest Diagnostics,308.86,Healthcare
+TX0328,edX,185.15,Education
+TX0081,Disney+,31.04,Entertainment
+TX0011,College Board,62.8,Education
+TX0143,National Grid,53.85,Utilities
+TX0222,GMAC,188.88,Education
+TX0495,Burger King,17.03,Food & Dining
+TX0493,LegalZoom,143.35,Other
+TX0442,Blue Cross Blue Shield,497.39,Healthcare
+TX0207,Cleveland Clinic,384.2,Healthcare
+TX0206,College Board,50.22,Education
+TX0157,Foot Locker,175.04,Shopping
+TX0451,T-Mobile,239.79,Utilities
+TX0301,Veolia Water,38.85,Utilities
+TX0119,National Grid,30.78,Utilities
+TX0045,Greyhound,70.87,Transportation
+TX0498,Metro Transit,70.99,Transportation
+TX0178,Xponential Fitness,35.14,Personal Care
+TX0190,LSAC,72.87,Education
+TX0185,US Cellular,47.05,Utilities
+TX0447,Kaplan Test Prep,178.74,Education
+TX0248,Live Nation,32.76,Entertainment
+TX0149,Blow Bar,73.35,Personal Care
+TX0483,National Grid,78.51,Utilities
+TX0161,Holiday Inn,248.97,Travel
+TX0461,United Airlines,128.35,Transportation
+TX0397,JetBlue,61.6,Transportation
+TX0359,Con Edison,40.12,Utilities
+TX0092,Jack in the Box,26.95,Food & Dining
+TX0355,Metro Transit,98.36,Transportation
+TX0065,Delta Airlines,12.94,Transportation
+TX0096,Turo,19.51,Transportation
+TX0454,GoodRx,284.84,Healthcare
+TX0163,Microsoft Store,34.59,Shopping
+TX0012,Vivid Seats,25.5,Entertainment
+TX0234,California Water,207.8,Utilities
+TX0419,Unknown Merchant,14.86,Other
+TX0006,PlayStation Store,39.3,Entertainment
+TX0142,Amtrak,35.0,Transportation
+TX0177,Royal Caribbean,289.01,Travel
+TX0368,Kroger,61.32,Food & Dining
+TX0275,Amazon Textbooks,123.26,Education
+TX0182,Holiday Inn,166.64,Travel
+TX0018,Centene,108.26,Healthcare
+TX0472,Cinemark,29.83,Entertainment
+TX0135,Hyatt Hotels,139.81,Travel
+TX0415,Molina Healthcare,452.32,Healthcare
+TX0376,Con Edison,245.15,Utilities
+TX0364,LegalZoom,125.84,Other
+TX0343,Barnes & Noble,289.8,Shopping
+TX0107,PlayStation Store,21.79,Entertainment
+TX0428,Nintendo eShop,24.84,Entertainment
+TX0421,Venmo,18.38,Other
+TX0469,Best Buy,174.23,Shopping
+TX0433,Kayak,149.7,Travel
+TX0001,Shell Gas Station,113.82,Transportation
+TX0412,National Grid,181.86,Utilities
+TX0479,Avvo,85.77,Other
+TX0037,GameStop,153.12,Shopping
+TX0184,Nail Salon,64.54,Personal Care
+TX0212,EZ Pass,144.02,Transportation
+TX0148,Coursera,108.78,Education
+TX0478,Royal Caribbean,240.81,Travel
+TX0450,Aetna,166.57,Healthcare
+TX0229,CVS Pharmacy,427.04,Healthcare
+TX0138,Cinemark,25.07,Entertainment
+TX0153,Walmart Beauty,68.35,Personal Care
+TX0128,StubHub,13.35,Entertainment
+TX0219,EZ Pass,124.7,Transportation
+TX0017,Waste Management,166.07,Utilities
+TX0118,Subway,49.4,Food & Dining
+TX0160,USAA,132.67,Other
+TX0204,ParkWhiz,70.01,Transportation
+TX0164,Blow Bar,65.13,Personal Care
+TX0108,Rite Aid,441.45,Healthcare
+TX0062,Live Nation,24.21,Entertainment
+TX0013,American Airlines,23.54,Transportation
+TX0405,Wendy's,74.71,Food & Dining
+TX0417,HBO Max,57.35,Entertainment
+TX0061,Aesop,74.34,Personal Care
+TX0243,AT&T Mobile,91.52,Utilities
+TX0384,Wendy's,60.2,Food & Dining
+TX0439,BP Gas Station,55.1,Transportation
+TX0109,Mayo Clinic,91.51,Healthcare
+TX0136,Four Seasons,187.34,Travel
+TX0458,California Water,98.74,Utilities
+TX0308,Best Western,348.16,Travel
+TX0441,Goodwill,119.15,Other
+TX0470,LinkedIn Learning,36.96,Education
+TX0214,Apple Music,51.64,Entertainment
+TX0056,PARKING METER,78.04,Transportation
+TX0346,Airbnb,286.68,Travel
+TX0005,McDonald's,11.56,Food & Dining
+TX0468,AT&T Mobile,107.23,Utilities
+TX0002,YouTube Premium,15.26,Entertainment
+TX0158,Chegg,168.41,Education
+TX0256,HBO Max,45.51,Entertainment
+TX0240,Salvation Army,78.9,Other
+TX0438,Carnival Cruise,459.37,Travel
+TX0195,Mayo Clinic,380.44,Healthcare
+TX0245,Sephora,54.08,Personal Care
+TX0362,Textbooks.com,139.54,Education
+TX0267,Western Union,96.53,Other
+TX0378,Publix,47.45,Food & Dining
+TX0280,Red Cross,24.35,Other
+TX0235,Aesop,50.93,Personal Care
+TX0074,SpotHero,70.35,Transportation
+TX0338,LabCorp,490.68,Healthcare
+TX0036,ETS GRE,51.67,Education
+TX0436,Starbucks,74.9,Food & Dining
+TX0273,Western Union,21.61,Other
+TX0086,Papa John's,31.53,Food & Dining
+TX0167,Amazon Prime Video,9.27,Entertainment
+TX0183,Ticketmaster,22.42,Entertainment
+TX0463,Zelle,162.41,Other
+TX0026,Westin Hotels,171.48,Travel
+TX0239,Vivid Seats,32.16,Entertainment
+TX0388,Amazon Prime Video,48.9,Entertainment
+TX0008,Hair Cuttery,25.94,Personal Care
+TX0115,Cox Communications,163.06,Utilities
+TX0356,Verizon Fios,194.29,Utilities
+TX0394,StubHub,45.66,Entertainment
+TX0370,JetBlue,142.33,Transportation
+TX0481,Aetna,68.78,Healthcare
+TX0192,GMAC,181.92,Education
+TX0291,Southern Company,45.71,Utilities
+TX0203,Progressive,134.28,Other
+TX0028,Panera Bread,62.53,Food & Dining
+TX0213,Sonic Drive-In,7.17,Food & Dining
+TX0014,WellCare,143.29,Healthcare
+TX0488,Best Buy,120.26,Shopping
+TX0302,Barnes & Noble,160.5,Shopping
+TX0114,PARKING METER,87.45,Transportation
+TX0425,Best Buy,166.66,Shopping
+TX0224,HBO Max,44.25,Entertainment
+TX0482,State Farm,107.75,Other
+TX0263,Lush,31.06,Personal Care
+TX0404,Skillshare,36.56,Education
+TX0140,Sport Clips,69.55,Personal Care
+TX0288,Waste Management,159.75,Utilities
+TX0043,SpotHero,133.87,Transportation
+TX0353,College Board,129.09,Education
+TX0064,Airbnb,161.56,Travel
+TX0265,Apple Store,261.85,Shopping
+TX0403,Carnival Cruise,185.99,Travel
+TX0386,Amazon,273.79,Shopping
+TX0247,Barnes & Noble College,115.48,Education
+TX0416,Walgreens,208.1,Healthcare
+TX0129,Hair Cuttery,97.51,Personal Care
+TX0329,Ritual,88.54,Personal Care
+TX0103,Microsoft Store,197.2,Shopping
+TX0083,Sephora,97.05,Personal Care
+TX0215,Wire Transfer,51.52,Other
+TX0271,Barnes & Noble College,24.08,Education
+TX0258,Lowe's,72.75,Shopping
+TX0196,Chegg,152.03,Education
+TX0385,KFC,30.54,Food & Dining
+TX0485,AT&T Internet,198.82,Utilities
+TX0448,College Board,167.21,Education
+TX0413,Alamo Drafthouse,31.12,Entertainment
+TX0430,Follett,31.59,Education
+TX0491,Chick-fil-A,6.31,Food & Dining
+TX0446,Ritual,87.22,Personal Care
+TX0357,Skillshare,154.47,Education
+TX0123,EasyPark,136.55,Transportation
+TX0274,HBO Max,37.02,Entertainment
+TX0120,Apple Store,294.14,Shopping
+TX0460,Microsoft Store,149.83,Shopping
+TX0369,Republic Services,150.25,Utilities
+TX0228,Rite Aid,260.39,Healthcare
+TX0122,Chegg,11.84,Education
+TX0490,Rite Aid,207.58,Healthcare
+TX0211,Pizza Hut,20.7,Food & Dining
+TX0023,StubHub,21.88,Entertainment
+TX0392,Health Mart,242.14,Healthcare
+TX0085,Hilton Hotels,439.09,Travel
+TX0335,VRBO,250.95,Travel
+TX0084,Spotify,29.13,Entertainment
+TX0474,Anytime Fitness,471.58,Healthcare
+TX0459,Budget Car Rental,81.04,Transportation
+TX0306,College Board,71.0,Education
+TX0068,Panera Bread,9.72,Food & Dining
+TX0317,Taco Bell,23.69,Food & Dining
+TX0173,EZ Pass,69.52,Transportation
+TX0432,Humana,302.93,Healthcare
+TX0345,Health Mart,438.98,Healthcare
+TX0277,Kaplan Test Prep,182.62,Education
+TX0422,Walgreens Boots,60.71,Personal Care
+TX0052,Sephora,61.9,Personal Care
+TX0152,PARKING METER,136.01,Transportation
+TX0427,Domino's Pizza,6.04,Food & Dining
+TX0080,Khan Academy,62.92,Education
+TX0071,Hilton Hotels,292.66,Travel
+TX0116,LabCorp,348.44,Healthcare
+TX0099,Arby's,10.74,Food & Dining
+TX0249,Holiday Inn,406.82,Travel
+TX0175,In-N-Out Burger,22.44,Food & Dining
+TX0110,Treat,33.74,Personal Care
+TX0093,KFC,38.38,Food & Dining
+TX0351,Grammarly,25.26,Education
+TX0339,Nintendo eShop,27.91,Entertainment
+TX0010,Sonic Drive-In,61.41,Food & Dining
+TX0186,Verizon Fios,89.78,Utilities
+TX0261,Lyft,51.47,Transportation
+TX0217,Alamo Drafthouse,44.37,Entertainment
+TX0489,PlayStation Store,37.05,Entertainment
+TX0048,The Body Shop,87.7,Personal Care
+TX0270,Airbnb,419.95,Travel
+TX0344,GameStop,289.95,Shopping
+TX0066,Rite Aid Pharmacy,60.9,Personal Care
+TX0374,Airbnb,156.74,Travel
+TX0456,Southwest Airlines,59.5,Transportation
+TX0193,Habitat for Humanity,8.81,Other
+TX0287,Hotels.com,359.32,Travel
+TX0358,JetBlue,33.29,Transportation
+TX0400,Booking.com,328.8,Travel
+TX0423,AMC Theatres,48.27,Entertainment
+TX0067,Subway,54.55,Food & Dining
+TX0201,VRBO,491.32,Travel
+TX0361,MasterClass,56.4,Education
+TX0471,Subway,57.23,Food & Dining
+TX0435,Walmart Beauty,48.51,Personal Care
+TX0487,Dairy Queen,57.29,Food & Dining
+TX0073,Sheraton Hotels,135.68,Travel
+TX0340,Udemy,70.45,Education
+TX0299,Metro Transit,144.67,Transportation
+TX0042,Sephora,69.63,Personal Care
+TX0500,GFL Environmental,104.69,Utilities
+TX0077,Chevron,66.37,Transportation
+TX0475,ATM Withdrawal,177.25,Other
+TX0337,Sport Clips,48.26,Personal Care
+TX0130,IKEA,260.74,Shopping
+TX0146,The Body Shop,41.59,Personal Care
+TX0198,Hyatt Hotels,172.82,Travel
+TX0381,Ticketmaster,17.89,Entertainment
+TX0286,Waste Connections,92.2,Utilities
+TX0049,Waste Management,141.69,Utilities
+TX0169,JetBlue,68.02,Transportation
+TX0034,Massage Envy,29.96,Personal Care
+TX0172,Apple Store,209.41,Shopping
+TX0332,Target Beauty,82.95,Personal Care
+TX0444,Rocket Lawyer,24.34,Other
+TX0027,Rite Aid Pharmacy,70.04,Personal Care
+TX0307,Uber,56.17,Transportation
+TX0348,Grammarly,194.29,Education
+TX0174,Samsung Store,160.21,Shopping
+TX0210,Booking.com,387.06,Travel
+TX0199,Booking.com,224.99,Travel
+TX0145,Aetna,309.01,Healthcare
+TX0191,Sheraton Hotels,78.02,Travel
+TX0187,Molina Healthcare,54.08,Healthcare
+TX0082,The Body Shop,9.81,Personal Care
+TX0313,Jimmy John's,65.86,Food & Dining
+TX0268,Ritz Carlton,132.96,Travel
+TX0269,Dunkin Donuts,70.87,Food & Dining
+TX0393,Valero,115.58,Transportation
+TX0225,Republic Services,162.09,Utilities
+TX0363,Home Depot,60.77,Shopping
+TX0127,Kroger,30.05,Food & Dining
+TX0021,American Airlines,48.92,Transportation
+TX0476,Home Depot,228.79,Shopping
+TX0429,Macy's,25.2,Shopping
+TX0259,IHG Hotels,376.06,Travel
+TX0044,Casella Waste,171.01,Utilities
+TX0366,IKEA,143.73,Shopping
+TX0176,JetBlue,28.67,Transportation
+TX0480,Vivid Seats,34.64,Entertainment
+TX0414,Regal Cinemas,13.17,Entertainment
+TX0032,Grammarly,97.18,Education
+TX0449,LSAC,148.63,Education
+TX0257,Health Mart,375.3,Healthcare
+TX0244,Habitat for Humanity,176.62,Other
+TX0310,Hotels.com,191.53,Travel
+TX0165,Rite Aid,411.94,Healthcare
+TX0097,Cinemark,14.23,Entertainment
+TX0334,Progressive,199.79,Other
+TX0293,Western Union,90.63,Other
+TX0231,Planet Fitness,447.41,Healthcare
+TX0022,Quest Diagnostics,194.54,Healthcare
+TX0379,Best Western,399.08,Travel
+TX0406,ExxonMobil,42.87,Transportation
+TX0284,Kaplan Test Prep,140.98,Education
+TX0298,WellCare,136.43,Healthcare
+TX0434,Miscellaneous,146.81,Other
+TX0197,Xponential Fitness,90.29,Personal Care
+TX0437,LSAC,140.36,Education
+TX0305,Hotels.com,261.5,Travel
+TX0315,Supercuts,64.15,Personal Care
+TX0047,Aqua America,197.63,Utilities
+TX0484,Miscellaneous,6.5,Other
+TX0497,Rite Aid,226.81,Healthcare
+TX0147,Venmo,54.67,Other
+TX0426,Costco,201.71,Shopping
+TX0189,Samsung Store,72.05,Shopping
+TX0030,Nintendo eShop,53.57,Entertainment
+TX0020,Pacific Gas Electric,218.17,Utilities
+TX0232,Carnival Cruise,118.85,Travel
+TX0237,BioReference,417.9,Healthcare
+TX0159,Cox Communications,76.24,Utilities
+TX0038,Safeway,12.68,Food & Dining
+TX0260,Xponential Fitness,31.88,Personal Care
+TX0181,Cost Cutters,90.23,Personal Care
+TX0029,Blue Cross Blue Shield,144.85,Healthcare
+TX0303,IHG Hotels,131.67,Travel
+TX0141,Great Clips,94.23,Personal Care
+TX0408,Gold's Gym,475.45,Healthcare
+TX0156,Duolingo,152.15,Education
+TX0324,Barnes & Noble,280.47,Shopping
+TX0227,Molina Healthcare,222.76,Healthcare
+TX0241,Dairy Queen,64.57,Food & Dining
+TX0035,Rocket Lawyer,180.08,Other
+TX0226,Budget Car Rental,119.57,Transportation
+TX0078,Health Mart,135.6,Healthcare
+TX0162,PlayStation Store,32.61,Entertainment
+TX0467,Con Edison,69.69,Utilities
+TX0443,Walmart Beauty,48.1,Personal Care
+TX0166,StubHub,24.14,Entertainment
+TX0320,Zelle,143.41,Other
+TX0326,Barnes & Noble College,196.25,Education
+TX0330,Amtrak,118.17,Transportation
+TX0290,Ticketmaster,15.75,Entertainment
+TX0452,Hotels.com,91.05,Travel
+TX0349,Hertz Car Rental,119.41,Transportation
+TX0230,Airbnb,245.09,Travel
+TX0297,Kroger,35.24,Food & Dining
+TX0473,Quest Diagnostics,194.48,Healthcare
+TX0289,IMAX,13.97,Entertainment
+TX0387,24 Hour Fitness,216.52,Healthcare
+TX0238,Amtrak,133.43,Transportation
+TX0253,Aetna,498.37,Healthcare
+TX0322,LinkedIn Learning,52.69,Education
+TX0396,Coursera,60.25,Education
+TX0091,KFC,56.5,Food & Dining
+TX0039,Microsoft Store,132.43,Shopping
+TX0336,Four Seasons,199.6,Travel
+TX0389,Humana,258.37,Healthcare
+TX0390,Comcast Xfinity,86.53,Utilities
+TX0079,Xbox Game Pass,31.33,Entertainment
+TX0309,Pimsleur,114.52,Education
+TX0089,Blow Bar,73.25,Personal Care
+TX0102,BioReference,143.82,Healthcare
+TX0132,Aetna,404.08,Healthcare
+TX0075,LSAC,98.73,Education
+TX0053,Booking.com,100.34,Travel
+TX0121,Dell Technologies,138.13,Shopping
+TX0076,Jimmy John's,50.74,Food & Dining
+TX0418,Hotels.com,348.25,Travel
+TX0331,College Board,187.51,Education
+TX0420,BioReference,494.58,Healthcare
+TX0373,AT&T Internet,249.86,Utilities
+TX0180,Hair Cuttery,83.9,Personal Care
+TX0179,Orbitz,416.75,Travel
+TX0398,Veolia Water,113.83,Utilities
+TX0464,Aesop,82.75,Personal Care
+TX0100,Progressive,106.94,Other
+TX0496,Avvo,167.25,Other
+TX0272,Domino's Pizza,15.44,Food & Dining
+TX0059,CVS Health,30.18,Personal Care
+TX0325,Aqua America,185.19,Utilities
+TX0262,Quest Diagnostics,161.6,Healthcare
+TX0040,American Airlines,63.43,Transportation
+TX0087,Codecademy,186.04,Education
+TX0399,Health Mart,342.3,Healthcare
+TX0171,Barnes & Noble College,85.93,Education

@@ -1,0 +1,12 @@
+{
+  "baseline_accuracy": 0.79,
+  "accuracy_per_round": [
+    0.79,
+    0.83,
+    0.86,
+    0.86
+  ],
+  "corrections_per_round": 10,
+  "total_corrections": 30,
+  "confidence_threshold": 0.7
+}

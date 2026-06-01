@@ -1,0 +1,53 @@
+# --- Secrets & Environment ---
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.toml
+.streamlit/secrets.toml
+
+# --- Virtual Environment ---
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- IDE & Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- ML Models & Artifacts (keep these in Git? if not, uncomment)
+# models/*.pkl
+# models/learning_curve.png
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Logs ---
+*.log
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+Desktop.ini
